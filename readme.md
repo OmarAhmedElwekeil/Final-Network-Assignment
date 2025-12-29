@@ -1,8 +1,8 @@
 # OSPF Dynamic Routing Lab (GNS3)
 
-**Student:** Ahmed Samy Hekal
-**ID:** 320230170
-**Date:** December 26, 2025
+**Student:** Omar Ahmed Elwekeil
+**ID:** 320230172
+**Date:** December 29, 2025
 
 ---
 
@@ -32,8 +32,8 @@ To verify the topology and connectivity, please follow these steps:
 Open your terminal and clone the project repository:
 
 ```bash
-git clone https://github.com/Ahmed-Hekal-01/NetworkAssignment.git
-cd NetworkAssignment
+git clone https://github.com/OmarAhmedElwekeil/Final-Network-Assignment.git
+cd Final-Network-Assignment
 ```
 
 2.  **Open the Project:**
